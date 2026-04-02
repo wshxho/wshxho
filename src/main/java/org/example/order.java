@@ -9,4 +9,9 @@ public class order {
     private int price;
     private int num;
     private int total;
+    public order() {
+        super();
+        // TODO Auto-generated constructor stub
+        this.total = price * num;
+    }
    }
