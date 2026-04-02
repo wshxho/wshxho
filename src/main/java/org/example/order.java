@@ -9,4 +9,7 @@ public class order {
     private int price;
     private int num;
     private int total;
+    public order() {
+        super();
+    }
    }
